@@ -1,0 +1,255 @@
+/* ===== Global Settings ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #000000, #1e1e2f, #3877ff);
+  color: white;
+}
+
+/* ===== Navigation Bar ===== */
+.navlist {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  list-style: none;
+  background: rgba(0, 0, 0, 0.5);
+  padding: 1rem;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 100;
+  backdrop-filter: blur(8px);
+}
+
+.navlist a {
+  color: white;
+  text-decoration: none;
+  text-transform: uppercase;
+  font-weight: 500;
+  position: relative;
+  transition: 0.3s;
+}
+
+.navlist a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 100%;
+  height: 2px;
+  background: #5db9ee;
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform 0.3s ease;
+}
+
+.navlist a:hover::after {
+  transform: scaleX(1);
+  transform-origin: left;
+}
+
+/* ===== Sections ===== */
+.section {
+  min-height: 100vh;
+  padding: 7rem 10%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+/* ===== Home Section ===== */
+.home-container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 3rem;
+}
+
+.left-section img {
+  width: 320px;
+  height: 320px;
+  border-radius: 50%;
+  border: 4px solid #5db9ee;
+  box-shadow: 0 0 25px rgba(93, 185, 238, 0.4);
+  transition: 0.4s;
+}
+
+.left-section img:hover {
+  transform: scale(1.05) rotate(3deg);
+}
+
+.right-section {
+  max-width: 600px;
+  text-align: left;
+}
+
+.right-section h1 span {
+  color: #5db9ee;
+}
+
+.right-section h2 {
+  color: #a6d8ff;
+  margin-bottom: 1rem;
+}
+
+.right-section p {
+  line-height: 1.8rem;
+  margin-bottom: 2rem;
+}
+
+.btn-container {
+  display: flex;
+  gap: 1rem;
+}
+
+.btn {
+  background: linear-gradient(90deg, #5db9ee, #3877ff);
+  color: white;
+  padding: 10px 20px;
+  border-radius: 25px;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: transparent;
+  border: 2px solid #5db9ee;
+  color: #5db9ee;
+  transform: scale(1.05);
+}
+
+/* ===== Qualification Section ===== */
+.qualification-container {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  padding: 40px;
+  box-shadow: 0 0 20px rgba(93, 185, 238, 0.3);
+  max-width: 900px;
+  text-align: center;
+}
+
+.qualification-container h1 {
+  color: #5db9ee;
+  margin-bottom: 20px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+th,
+td {
+  padding: 12px;
+  text-align: center;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+th {
+  color: #5db9ee;
+  text-transform: uppercase;
+}
+
+tr:hover {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+/* ===== Hobbies Section ===== */
+.container {
+  max-width: 900px;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 15px;
+  padding: 40px;
+  box-shadow: 0 0 20px rgba(93, 185, 238, 0.2);
+}
+
+.container h1 {
+  color: #5db9ee;
+  margin-bottom: 1rem;
+}
+
+.container h2 {
+  margin-top: 20px;
+  color: #a6d8ff;
+}
+
+ol,
+ul {
+  padding-left: 30px;
+  line-height: 1.8rem;
+}
+
+li:hover {
+  color: #5db9ee;
+  transform: translateX(8px);
+  transition: 0.3s;
+}
+
+/* ===== Contact Section ===== */
+.contact-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3rem;
+  align-items: center;
+  justify-content: center;
+}
+
+.contact-form {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(56, 119, 255, 0.4);
+  max-width: 450px;
+  width: 100%;
+}
+
+.contact-form h2 {
+  text-align: center;
+  color: #5db9ee;
+  margin-bottom: 1rem;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  box-shadow: 0 0 10px #5db9ee;
+}
+
+.contact-photo {
+  width: 280px;
+  height: 280px;
+  border-radius: 50%;
+  border: 4px solid #5db9ee;
+  object-fit: cover;
+  box-shadow: 0 0 25px rgba(93, 185, 238, 0.4);
+}
+
+/* ===== Footer ===== */
+footer {
+  text-align: center;
+  padding: 1.5rem;
+  background: rgba(0, 0, 0, 0.6);
+  color: #aaa;
+  font-size: 0.9rem;
+}
